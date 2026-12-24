@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spoji 4</title>
+<meta name="claude:search" content="Zimski Spoji 4 (Connect Four, 4 u nizu) za dva igrača na istom uređaju. Ledena ploča, pahulje koje padaju, animirani žetoni i brojanje pobjeda.">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#071233">
+</head>
+<body>
+<div id="snow" aria-hidden="true"></div>
+<main>
+  <h1>❄ Zimski Spoji 4 ❄</h1>
+  <div id="lobby">
+    <button class="btn" id="host">Napravi sobu</button>
+    <input id="code" maxlength="5" placeholder="KOD" autocomplete="off" aria-label="Kod sobe">
+    <button class="btn" id="join">Uđi u sobu</button>
+  </div>
+  <div class="score">
+    <div class="player" id="s1">Plavi <b>0</b></div>
+    <div class="player" id="s2">Crveni <b>0</b></div>
+  </div>
+  <div id="status" aria-live="polite"></div>
+  <div id="board"></div>
+  <button class="btn" id="new">Nova igra</button>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
